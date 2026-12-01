@@ -1,5 +1,7 @@
 # Factura Pública para Dolibarr (Lite)
 
+**Más información:** https://facilo.es/trabajos/factura-publica/
+
 **Cobra antes de la Administración.** Factura Pública convierte las facturas que ya validas en Dolibarr en archivos Facturae 3.2.2 listos para FACe, el punto de entrada de facturas del sector público. Sin portales, sin copiar datos a mano y sin facturas rechazadas por un código DIR3 mal puesto.
 
 Es un módulo de [Facilo](https://facilo.es). Más información y versión completa: **https://facturapublica.facilo.es**
